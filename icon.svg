@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Centered blue circle with diameter equal to the icon width (100px) -->
+  <circle cx="50" cy="50" r="50" fill="#0056b3" />
+  
+  <!-- Centered white Polish character 'ę' moved up ~5% more (y=34 -> y=29) -->
+  <text 
+    x="50" 
+    y="29" 
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+    font-size="104" 
+    font-weight="bold" 
+    fill="#ffffff" 
+    text-anchor="middle"
+    dominant-baseline="central">ę</text>
+</svg>
